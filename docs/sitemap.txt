@@ -140,6 +140,7 @@ https://shionn.github.io/2026/noir-serment-std-cavalerie.html
 https://shionn.github.io/2026/noir-serment-std-chef-de-guerre.html
 https://shionn.github.io/2026/noir-serment-std-maraudeurs.html
 https://shionn.github.io/2026/noir-serment-std-monstre.html
+https://shionn.github.io/2026/noir-serment-std-reine-de-guerre.html
 https://shionn.github.io/2026/noir-serment-std-tzarketh.html
 https://shionn.github.io/2026/nvidia-proxmox-lxc-passthrought-ollama.html
 https://shionn.github.io/2026/pattern-singleton-java.html
