@@ -5,7 +5,7 @@
 	"tags": ["War Game", "Dungeon and Laser", "Deuslair", "JdR"],
 	"category": "War Game",
 	"logo": "pictures/titles/dungeon-and-laser-deuslair.jpg",
-	"published": false,
+	"published": true,
 	"js" : [ ],
 	"author": "Shionn"
 }

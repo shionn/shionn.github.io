@@ -298,6 +298,7 @@ Ombrage	72071
 
 [after date="2027/01/10"]
 ## Ratling
+
 Après mes skavens peints majoritairement en 2023. Lors de la sortie de la V4, j'ai acheté la boite de base qui vient donc compléter mon armée.
 
 * Peinte en novembre 2026
@@ -307,6 +308,21 @@ Après mes skavens peints majoritairement en 2023. Lors de la sortie de la V4, j
 pictures/aos/skaven/ratling/01.jpg
 pictures/aos/skaven/ratling/02.jpg
 pictures/aos/skaven/ratling/03.jpg
+[/gallery]
+[/after]
+
+[after date="2027/01/32"]
+## Jezzails
+
+Après mes skavens peints majoritairement en 2023. Lors de la sortie de la V4, j'ai acheté la boite de base qui vient donc compléter mon armée.
+
+* Peinte en Decembre 2026
+* En environ 8 heures
+
+[gallery w=700 h=250]
+pictures/aos/skaven/jezzails/01.jpg
+pictures/aos/skaven/jezzails/02.jpg
+pictures/aos/skaven/jezzails/03.jpg
 [/gallery]
 [/after]
 

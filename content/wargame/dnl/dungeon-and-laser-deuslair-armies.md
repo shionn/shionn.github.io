@@ -137,7 +137,6 @@ pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-displaced-rider/04.jpg
 
 ### Malicious ancient dryad (SG)
 
-
 - Peinte en Septembre 2026
 - En environ 2 heures 30 minutes
 
@@ -201,7 +200,7 @@ pictures/dungeon-and-laser/deuslair/strech/chaos/possessed-mass-of-flesh/03.jpg
 ### Gorgers (Armies)
 
 - Peinte en Aout 2026
-- En environ 5 heure
+- En environ 5 heures
 
 [gallery w=400 h=200]
 pictures/dungeon-and-laser/deuslair/addon/chaos/gorgers/01.jpg
@@ -210,7 +209,13 @@ pictures/dungeon-and-laser/deuslair/addon/chaos/gorgers/02.jpg
 
 ### The Gourmet (Armies)
 
-todo
+- Peinte en Novembre 2026
+- En environ 3 heures 30 minutes
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/addon/chaos/gourmet/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/gourmet/02.jpg
+[/gallery]
 
 ## Heralds of Frost
 

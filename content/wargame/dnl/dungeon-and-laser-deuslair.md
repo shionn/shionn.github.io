@@ -84,13 +84,27 @@ pictures/dungeon-and-laser/encounters/dragsa/tu-ur/4.jpg
 
 ### Krill Conscript (SG)
 
-todo
+- Peinte en Janvier 2026
+- En environ 2 heures
+
+[gallery w=170 h=200]
+pictures/dungeon-and-laser/deuslair/strech/dragsta/krill-conscript/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/dragsta/krill-conscript/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/dragsta/krill-conscript/03.jpg
+pictures/dungeon-and-laser/deuslair/strech/dragsta/krill-conscript/04.jpg
+[/gallery]
 
 ## Undying Queendom
 
 ### Court Agent (SG)
 
-todo
+- Peinte en Fevrier 2026
+- En environ 1 heure
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/dragsta/court-agent/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/dragsta/court-agent/02.jpg
+[/gallery]
 
 ### Court Forerunner (Core)
 
@@ -118,13 +132,26 @@ pictures/dungeon-and-laser/deuslair/core/dragsta/princess-kerubo/2.jpg
 
 ### Champion of Lay (SG)
 
-todo
+- Peinte en Janiver 2026
+- En environ 2 heures pour le champion
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/dragsta/champion-of-lay/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/dragsta/champion-of-lay/02.jpg
+[/gallery]
 
 ### Wardress of Lay (Armies)
 
-todo
+- Peinte en Janiver 2026
+- En environ 6 heures
 
-[after date="2026/05/21"]
+[gallery w=450 h=200]
+pictures/dungeon-and-laser/deuslair/addon/dragsta/waytress-of-lay/01.jpg
+[/gallery]
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/addon/dragsta/waytress-of-lay/02.jpg
+pictures/dungeon-and-laser/deuslair/addon/dragsta/waytress-of-lay/03.jpg
+[/gallery]
 
 # Alliance de Redoe
 
@@ -149,17 +176,38 @@ pictures/dungeon-and-laser/deuslair/core/redoe/ancient-protectors/05.jpg
 
 ### Din Huine (Armies)
 
-todo
+- Peinte en Fevrier 2026
+- En environ 5 heures
+
+[gallery w=450 h=200]
+pictures/dungeon-and-laser/deuslair/addon/redoe/din-huine/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/redoe/din-huine/02.jpg
+[/gallery]
 
 ### Vindu Caster (SG)
 
-todo
+- Peinte en aout 2026
+- En environ 1 heure
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/redoe/vindu-caster/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/vindu-caster/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/vindu-caster/03.jpg
+[/gallery]
 
 ## Encura Outcasts
 
 ### Encura Outcast (SG)
 
-todo
+- Peinte en aout 2026
+- En environ 1 heure
+
+[gallery w=180 h=200]
+pictures/dungeon-and-laser/deuslair/strech/redoe/encura-outcast/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/encura-outcast/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/encura-outcast/03.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/encura-outcast/04.jpg
+[/gallery]
 
 ## Harrat Wing
 
@@ -187,7 +235,7 @@ pictures/dungeon-and-laser/deuslair/core/redoe/harrat-wing/07.jpg
 ### Jannah Member (Core)
 
 - Peinte en Juillet 2025
-- En 5 heure environ.
+- En 5 heures environ.
 
 [gallery w=450 h=200]
 pictures/dungeon-and-laser/deuslair/core/redoe/jannah/1.jpg
@@ -198,7 +246,13 @@ pictures/dungeon-and-laser/deuslair/core/redoe/jannah/2.jpg
 
 ### Knights of Ruth (Armies)
 
-todo
+- Peinte en Avril 2026
+- En environ 5 heures
+
+[gallery w=450 h=200]
+pictures/dungeon-and-laser/deuslair/addon/redoe/knights-of-ruth/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/redoe/knights-of-ruth/02.jpg
+[/gallery]
 
 ## Knights of Tidor
 
@@ -225,7 +279,14 @@ pictures/dungeon-and-laser/deuslair/core/redoe/knights-tidor/09.jpg
 
 ### Tidor the Dwarf Chieftan (SG)
 
-todo
+- Peinte en Mai 2026
+- En environ 2h30
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/redoe/tidor-the-dwarf-chieftan/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/tidor-the-dwarf-chieftan/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/tidor-the-dwarf-chieftan/03.jpg
+[/gallery]
 
 ## Rashers from the Scareguards
 
@@ -285,46 +346,99 @@ pictures/dungeon-and-laser/deuslair/core/redoe/yvanda/8.jpg
 
 ### Displaced Rider (SG)
 
-todo
+- Peinte en Aout 2026
+- En environ 2 heures
+
+[gallery w=180 h=200]
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-displaced-rider/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-displaced-rider/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-displaced-rider/03.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-displaced-rider/04.jpg
+[/gallery]
 
 ### Malicious ancient dryad (SG)
 
-todo
+- Peinte en Septembre 2026
+- En environ 2 heures 30 minutes
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-malicious-dryad/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-malicious-dryad/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-malicious-dryad/03.jpg
+[/gallery]
+
 
 ### Yv'anda Armored Warrior (SG)
 
-todo
+- Peinte en Mars 2026
+- En environ 1h20
 
-[/after]
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-armored-warrior/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-armored-warrior/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/redoe/yvanda-armored-warrior/03.jpg
+[/gallery]
 
-[after date="2026/07/16"]
 # Disciple du Chaos
 
 ## Demonic Reinforcements 
 
 ### Augmented Demon (SG)
 
-todo
+- Peinte en Septembre 2026
+- En environ 2 heures 30 minutes
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/chaos/augmented-demon/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/augmented-demon/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/augmented-demon/03.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/augmented-demon/04.jpg
+[/gallery]
 
 ### Devourer of Sanity (SG)
 
-todo
+- Peinte en Septembre 2026
+- En environ 1 heure 30 minutes
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/chaos/devourer-of-sanity/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/devourer-of-sanity/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/devourer-of-sanity/03.jpg
+[/gallery]
 
 ### Possessed Mass of Flesh (SG)
 
-todo
+- Peinte en Novembre 2026
+- En environ 1 heure 30 minutes
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/chaos/possessed-mass-of-flesh/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/possessed-mass-of-flesh/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/possessed-mass-of-flesh/03.jpg
+[/gallery]
 
 ## Gorgers 
 
-todo
-
 ### Gorgers (Armies)
 
-todo
+- Peinte en Aout 2026
+- En environ 5 heures
+
+[gallery w=400 h=200]
+pictures/dungeon-and-laser/deuslair/addon/chaos/gorgers/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/gorgers/02.jpg
+[/gallery]
 
 ### The Gourmet (Armies)
 
-todo
+- Peinte en Novembre 2026
+- En environ 3 heures 30 minutes
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/addon/chaos/gourmet/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/gourmet/02.jpg
+[/gallery]
+
 
 ## Heralds of Frost
 
@@ -348,7 +462,13 @@ pictures/dungeon-and-laser/deuslair/core/chaos/heralds-frost/06.jpg
 
 ### Queen of Winter (SG)
 
-todo
+- Peinte en Aout 2026
+- En environ 5 heures
+
+[gallery w=400 h=200]
+pictures/dungeon-and-laser/deuslair/addon/chaos/gorgers/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/gorgers/02.jpg
+[/gallery]
 
 ## Heralds of Hunger
 
@@ -415,17 +535,36 @@ pictures/dungeon-and-laser/deuslair/core/chaos/heralds-plague/06.jpg
 
 ### Swarm Warrior (SG)
 
-todo
+- Peinte en Septembre 2026
+- En environ 2 heures 30 minutes
+
+[gallery w=240 h=200]
+pictures/dungeon-and-laser/deuslair/strech/chaos/swarm-warrior/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/swarm-warrior/02.jpg
+[/gallery]
 
 ## Impalers
 
 ### Impalers (Armies)
 
-todo
+- Peinte en Aout 2026
+- En environ 5 heure
+
+[gallery w=400 h=200]
+pictures/dungeon-and-laser/deuslair/addon/chaos/impalers/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/impalers/02.jpg
+[/gallery]
 
 ### Volard (Armies)
 
-todo
+- Peinte en Septembre 2026
+- En environ 3 heures 30 minutes
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/addon/chaos/volard/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/volard/02.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/volard/03.jpg
+[/gallery]
 
 ## Pandemonium
 
@@ -451,13 +590,27 @@ pictures/dungeon-and-laser/deuslair/core/chaos/pandemonium/09.jpg
 
 ### Prophet of Chaos (SG)
 
-todo
+- Peinte en Octobre 2026
+- En environ 4 heures
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/chaos/prophet-of-chaos/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/prophet-of-chaos/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/prophet-of-chaos/03.jpg
+[/gallery]
 
 ## Soulless
 
 ### Soulless (Armies)
 
-todo
+- Peinte en Juin 2026
+- En environ 3 heure
+
+[gallery w=400 h=200]
+pictures/dungeon-and-laser/deuslair/addon/chaos/soulless/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/soulless/02.jpg
+[/gallery]
+
 
 ## The Betrayers
 
@@ -482,7 +635,15 @@ pictures/dungeon-and-laser/deuslair/core/chaos/betrayers/06.jpg
 
 ### Kala, the Fallen Queen (SG)
 
-todo
+- Peinte en Septembre 2026
+- En environ 2 heures
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/chaos/kala-the-fallen-queen/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/kala-the-fallen-queen/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/kala-the-fallen-queen/03.jpg
+[/gallery]
+
 
 ## The Tainted
 
@@ -506,7 +667,16 @@ pictures/dungeon-and-laser/deuslair/core/chaos/tainted/07.jpg
 
 ### Bishop of Elishu (SG)
 
-todo
+- Peinte en Fevrier 2026
+- En environ 2 heures
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/strech/chaos/bishop-of-elishu/01.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/bishop-of-elishu/02.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/bishop-of-elishu/03.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/bishop-of-elishu/04.jpg
+pictures/dungeon-and-laser/deuslair/strech/chaos/bishop-of-elishu/05.jpg
+[/gallery]
 
 ## The Unvolved
 
@@ -532,17 +702,28 @@ pictures/dungeon-and-laser/deuslair/core/chaos/unvolved/07.jpg
 
 ### Mahazeal (Armies)
 
-todo 
+- Peinte en Janvier 2026
+- En environ 4 heures
+
+[gallery w=150 h=200]
+pictures/dungeon-and-laser/deuslair/addon/chaos/wraith/01.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/wraith/02.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/wraith/03.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/wraith/04.jpg
+[/gallery] 
 
 ### Wraith (Armies)
 
-todo 
+- Peinte en Juillet 2026
+- En environ 4 heure
 
-
-[/after]
+[gallery w=400 h=200]
+pictures/dungeon-and-laser/deuslair/addon/chaos/wraith/11.jpg
+pictures/dungeon-and-laser/deuslair/addon/chaos/wraith/12.jpg
+[/gallery]
 
 # Strech Goal
 
-TODO
+TODO (peut être jamais ?)
 
  
