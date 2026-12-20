@@ -21,6 +21,7 @@ https://shionn.github.io/index-19.html
 https://shionn.github.io/index-20.html
 https://shionn.github.io/index-21.html
 https://shionn.github.io/index-22.html
+https://shionn.github.io/index-23.html
 https://shionn.github.io/2023/armee-nighthaunt.html
 https://shionn.github.io/2023/armee-skaven.html
 https://shionn.github.io/2023/debian-general-help-kit.html
@@ -133,10 +134,13 @@ https://shionn.github.io/2026/gloomspite-squig-herd.html
 https://shionn.github.io/2026/gobs-shaman-et-fanatic-metal.html
 https://shionn.github.io/2026/griffarque-ronge-bete.html
 https://shionn.github.io/2026/java-linux-game-launcher.html
+https://shionn.github.io/2026/llama-proxmox-nvidia.html
 https://shionn.github.io/2026/mononokee-nomnom.html
 https://shionn.github.io/2026/noir-serment-std-cavalerie.html
+https://shionn.github.io/2026/noir-serment-std-chef-de-guerre.html
 https://shionn.github.io/2026/noir-serment-std-maraudeurs.html
 https://shionn.github.io/2026/noir-serment-std-monstre.html
+https://shionn.github.io/2026/noir-serment-std-reine-de-guerre.html
 https://shionn.github.io/2026/noir-serment-std-tzarketh.html
 https://shionn.github.io/2026/nvidia-proxmox-lxc-passthrought-ollama.html
 https://shionn.github.io/2026/pattern-singleton-java.html
@@ -145,6 +149,7 @@ https://shionn.github.io/2026/proxmox-help-kit.html
 https://shionn.github.io/2026/repaint-genshin-diluc-fischi.html
 https://shionn.github.io/2026/tortuga-2026.html
 https://shionn.github.io/2026/underworld-gloom-mollog.html
+https://shionn.github.io/2026/vermines-de-choc.html
 https://shionn.github.io/2026/warcry-std.html
 https://shionn.github.io/2026/whisperia-1x13-les-hobgobelins.html
 https://shionn.github.io/2026/whisperia-1x14-le-mausolee.html
@@ -214,6 +219,7 @@ https://shionn.github.io/tag/kit-bash.html
 https://shionn.github.io/tag/kit-survie.html
 https://shionn.github.io/tag/kruelboyz.html
 https://shionn.github.io/tag/linux.html
+https://shionn.github.io/tag/llama.html
 https://shionn.github.io/tag/manga.html
 https://shionn.github.io/tag/matos.html
 https://shionn.github.io/tag/metal.html
