@@ -262,16 +262,9 @@
 			</span>
 		</div>
 	</header>
-	<section><pre>java.lang.StringIndexOutOfBoundsException: Range [0, -1) out of bounds for length 0
-	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:55)
-	at java.base/jdk.internal.util.Preconditions$1.apply(Preconditions.java:52)
-	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:213)
-	at java.base/jdk.internal.util.Preconditions$4.apply(Preconditions.java:210)
-	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:98)
-	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckFromToIndex(Preconditions.java:112)
-	at java.base/jdk.internal.util.Preconditions.checkFromToIndex(Preconditions.java:349)
-	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4855)
-	at java.base/java.lang.String.substring(String.java:2823)
+	<section><pre>java.lang.StringIndexOutOfBoundsException: begin 0, end -1, length 0
+	at java.base/java.lang.String.checkBoundsBeginEnd(String.java:4606)
+	at java.base/java.lang.String.substring(String.java:2709)
 	at blog.template.formater.gallery.GalleryThumbnail.filename(GalleryThumbnail.java:50)
 	at blog.template.formater.gallery.GalleryThumbnail.create(GalleryThumbnail.java:24)
 	at blog.template.formater.gallery.GalleryRenderer.buildImgAttrs(GalleryRenderer.java:49)
@@ -288,8 +281,9 @@
 	at org.commonmark.renderer.html.HtmlRenderer.render(HtmlRenderer.java:74)
 	at blog.template.formater.ContentFormater.fullPost(ContentFormater.java:41)
 	at blog.model.Article.getFullContent(Article.java:86)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at jdk.internal.reflect.GeneratedMethodAccessor39.invoke(Unknown Source)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
 	at org.thymeleaf.standard.expression.OGNLShortcutExpression.getObjectProperty(OGNLShortcutExpression.java:215)
 	at org.thymeleaf.standard.expression.OGNLShortcutExpression.evaluate(OGNLShortcutExpression.java:111)
 	at org.thymeleaf.standard.expression.OGNLVariableExpressionEvaluator.executeExpression(OGNLVariableExpressionEvaluator.java:328)
@@ -315,6 +309,15 @@
 	at blog.generator.Generator.generate(Generator.java:50)
 	at blog.generator.Generator.main(Generator.java:27)
 	at blog.Generator.main(Generator.java:9)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:840)
 </pre></section>
 	<footer>
 		<em class="author">par Shionn, le 29 janvier 2026<span>, derniére modification le 16 juillet 2026</span>.</em>
