@@ -143,6 +143,7 @@ https://shionn.github.io/2026/noir-serment-std-monstre.html
 https://shionn.github.io/2026/noir-serment-std-reine-de-guerre.html
 https://shionn.github.io/2026/noir-serment-std-tzarketh.html
 https://shionn.github.io/2026/nvidia-proxmox-lxc-passthrought-ollama.html
+https://shionn.github.io/2026/orphanage.html
 https://shionn.github.io/2026/pattern-singleton-java.html
 https://shionn.github.io/2026/pc-gaming-m720q-rx6400-v2.html
 https://shionn.github.io/2026/proxmox-help-kit.html
@@ -155,6 +156,7 @@ https://shionn.github.io/2026/whisperia-1x13-les-hobgobelins.html
 https://shionn.github.io/2026/whisperia-1x14-le-mausolee.html
 https://shionn.github.io/2026/whisperia-1x15-la-crypte.html
 https://shionn.github.io/category/code.html
+https://shionn.github.io/category/debian.html
 https://shionn.github.io/category/diy.html
 https://shionn.github.io/category/diy.html
 https://shionn.github.io/category/jdr.html
@@ -166,6 +168,7 @@ https://shionn.github.io/category/war-game.html
 https://shionn.github.io/tag/3dprint.html
 https://shionn.github.io/tag/annuaire.html
 https://shionn.github.io/tag/aos.html
+https://shionn.github.io/tag/apt.html
 https://shionn.github.io/tag/apt.html
 https://shionn.github.io/tag/arduino.html
 https://shionn.github.io/tag/arm-e.html
@@ -181,6 +184,7 @@ https://shionn.github.io/tag/d-cor.html
 https://shionn.github.io/tag/d-fi.html
 https://shionn.github.io/tag/d-pot.html
 https://shionn.github.io/tag/dark-angel.html
+https://shionn.github.io/tag/debian.html
 https://shionn.github.io/tag/debian.html
 https://shionn.github.io/tag/decors.html
 https://shionn.github.io/tag/descent.html
@@ -234,6 +238,8 @@ https://shionn.github.io/tag/ntp.html
 https://shionn.github.io/tag/nvidia.html
 https://shionn.github.io/tag/ollama.html
 https://shionn.github.io/tag/openrgb.html
+https://shionn.github.io/tag/orphanage.html
+https://shionn.github.io/tag/packaging.html
 https://shionn.github.io/tag/pattern.html
 https://shionn.github.io/tag/peinture.html
 https://shionn.github.io/tag/photo.html
@@ -243,6 +249,7 @@ https://shionn.github.io/tag/proxmox.html
 https://shionn.github.io/tag/ps-5.html
 https://shionn.github.io/tag/python.html
 https://shionn.github.io/tag/repaint.html
+https://shionn.github.io/tag/reprepro.html
 https://shionn.github.io/tag/ressources.html
 https://shionn.github.io/tag/sangoku.html
 https://shionn.github.io/tag/screenshost.html

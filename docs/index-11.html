@@ -162,6 +162,7 @@
 						<li><a href="2025/debian-gaming-help-kit.html">Kit d&#39;aide Gaming sur Debian</a></li>
 						<li><a href="2025/debian-execute-task-before-and-after-suspend.html">Script avant &amp; après la veille</a></li>
 						<li><a href="2025/openrgb-sur-debian.html">OpenRGB sur Débian</a></li>
+						<li><a href="2026/orphanage.html">Orphanage : un dépot Debian</a></li>
 					</ul>
 				</li>
 				<li>
@@ -243,6 +244,44 @@
 	</header>
 	<main>
 		
+			
+				<article class="short">
+	<header>
+		
+		<h1><a href="2025/debian-gaming-help-kit.html">Kit d&#39;aide gaming sur Debian</a></h1>
+		<div>
+			<span>Publié le 09 octobre 2025</span>
+			<span>
+				<span class="fa fa-folder-open"></span>
+				<a href="category/linux.html">Linux</a>
+			</span>
+			<span>
+				<span class="fa fa-flag"></span>
+				<a href="tag/linux.html">Linux</a><a href="tag/debian.html">Debian</a><a href="tag/gaming.html">Gaming</a><a href="tag/kit-survie.html">Kit Survie</a>
+			</span>
+		</div>
+	</header>
+	<section><p>Voici ma petite liste de truc et astuce pour jouer sous Debian.
+Cette page se concentre sur l'aspect jeux vidéo.
+Pour des astuces plus généraliste merci de <a href="2023/debian-general-help-kit.html">regarder cette page</a>.</p>
+<h1>Installation</h1>
+<h2>Steam</h2>
+<h3>avec extrepo</h3>
+<pre class="shell"><code class="shell">sudo apt install extrepo
+# editer /etc/extrepo/config.yml et activer contrib et non-free
+sudo extrepo enable steam
+sudo apt update
+sudo apt install steam-launcher
+steam-launcher
+# suivre les instructions (cela activera le i386 et installera les paquet necessaire)
+</code></pre>
+<h3>Ancienne méthode</h3>
+<p>Il faut ajouter les dépôts <em>non-free</em> puis Ajouter des l'architecture i386, mettre à jour les depot puis installer steam :</p>
+</section>
+	<footer>
+		<a href="2025/debian-gaming-help-kit.html"><span class="fa fa-eye"></span> Lire la suite</a>
+	</footer>
+</article>
 			
 				<article class="short">
 	<header>
@@ -369,39 +408,6 @@ sur la page dédiée à <a href="2025/armee-gloomspite-gitz.html">Mon armée Glo
 	</footer>
 </article>
 			
-				<article class="short">
-	<header>
-		<img src="pictures/titles/elfe-noir/arbaletriers.jpg" title="Arbaletriers Elfes Noirs" alt="Arbaletriers Elfes Noirs" />
-		<h1><a href="2025/elfes-noirs-arbaletriers.html">Arbaletriers Elfes Noirs</a></h1>
-		<div>
-			<span>Publié le 30 août 2025</span>
-			<span>
-				<span class="fa fa-folder-open"></span>
-				<a href="category/war-game.html">War Game</a>
-			</span>
-			<span>
-				<span class="fa fa-flag"></span>
-				<a href="tag/war-game.html">War Game</a><a href="tag/figurine.html">Figurine</a><a href="tag/elfes-noirs.html">Elfes Noirs</a><a href="tag/warhammer-battle.html">Warhammer Battle</a>
-			</span>
-		</div>
-	</header>
-	<section><p>En 2024, j'ai choisi de réaliser enfin mon rêve de gosse, compléter et peindre mon armée elfes noirs telle que je la voulais étant enfant.</p>
-<p>Voici mon premier pack de 12 arbaletriers elfes noirs en plastique.
-Ils proviennent d'un lot d'une armée que j'ai rachetée (merci David).
-Je les ai décapée, décollée et recollée. Il y a eu de la perte :p</p>
-<ul>
-<li>Peinte en Novembre 2024</li>
-<li>Environ 8h30</li>
-</ul>
-<div class="gallery"><a href="pictures/battle/dark-elves/arbaletriers/01.jpg"><img src="pictures/battle/dark-elves/arbaletriers/01-250-200.jpg" width="250" height="200"></a><a href="pictures/battle/dark-elves/arbaletriers/02.jpg"><img src="pictures/battle/dark-elves/arbaletriers/02-250-200.jpg" width="250" height="200"></a><a href="pictures/battle/dark-elves/arbaletriers/03.jpg"><img src="pictures/battle/dark-elves/arbaletriers/03-250-200.jpg" width="250" height="200"></a><a href="pictures/battle/dark-elves/arbaletriers/04.jpg"><img src="pictures/battle/dark-elves/arbaletriers/04-250-200.jpg" width="250" height="200"></a><a href="pictures/battle/dark-elves/arbaletriers/05.jpg"><img src="pictures/battle/dark-elves/arbaletriers/05-250-200.jpg" width="250" height="200"></a><a href="pictures/battle/dark-elves/arbaletriers/06.jpg"><img src="pictures/battle/dark-elves/arbaletriers/06-250-200.jpg" width="250" height="200"></a></div>
-<p>Vous trouverez toutes mes unités ainsi que toutes les recettes de peinture que j'ai utilisées
-sur la page dédiée à <a href="2024/armee-elfes-noirs.html">Mon armée elfes noirs</a>.</p>
-</section>
-	<footer>
-		<a href="2025/elfes-noirs-arbaletriers.html"><span class="fa fa-eye"></span> Lire la suite</a>
-	</footer>
-</article>
-			
 			<div>
 				
 				<a href="index-10.html">&lt;</a>
@@ -442,6 +448,9 @@ sur la page dédiée à <a href="2024/armee-elfes-noirs.html">Mon armée elfes n
 					</li>
 					<li>
 						<a href="category/war-game.html">War Game&nbsp;(79)</a>
+					</li>
+					<li>
+						<a href="category/debian.html">debian&nbsp;(1)</a>
 					</li>
 					<li>
 						<a href="category/diy.html">diy&nbsp;(1)</a>
@@ -662,6 +671,16 @@ sur la page dédiée à <a href="2024/armee-elfes-noirs.html">Mon armée elfes n
 					Whisperia&nbsp;(16)
 				</a><a href="tag/wifi.html" class="tag0">
 					WiFi&nbsp;(2)
+				</a><a href="tag/apt.html" class="tag0">
+					apt&nbsp;(1)
+				</a><a href="tag/debian.html" class="tag0">
+					debian&nbsp;(1)
+				</a><a href="tag/orphanage.html" class="tag0">
+					orphanage&nbsp;(1)
+				</a><a href="tag/packaging.html" class="tag0">
+					packaging&nbsp;(1)
+				</a><a href="tag/reprepro.html" class="tag0">
+					reprepro&nbsp;(1)
 				</a><a href="tag/sqlite.html" class="tag0">
 					sqlite&nbsp;(1)
 				</a><a href="tag/w40k.html" class="tag0">
@@ -672,11 +691,12 @@ sur la page dédiée à <a href="2024/armee-elfes-noirs.html">Mon armée elfes n
 				<h1><span class="fa fa-calendar"></span> Calendrier</h1>
 					<ul class="tree">
 					<li>
-						<a href="#">2026 (44)</a>
+						<a href="#">2026 (45)</a>
 						<ul>
 							<li>
-								<a href="#">décembre (2)</a>
+								<a href="#">décembre (3)</a>
 								<ul>
+									<li><a href="2026/orphanage.html">Orphanage : mon dépôt Debian de paquets orphelins</a></li>
 									<li><a href="2026/vermines-de-choc.html">Vermines de Chocs</a></li>
 									<li><a href="2026/noir-serment-std-reine-de-guerre.html">Noir Serment : Reine de Guerre</a></li>
 								</ul>
